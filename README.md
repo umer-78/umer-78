@@ -59,6 +59,7 @@ interactive 3D scene about its own project, drawn with three.js.
 | [research-agents](https://github.com/umer-78/research-agents) · [demo](https://umer-78.github.io/research-agents/) | Multi-agent research with durable state, budgets and cited findings. It answered 94% of sub-questions with 15% of tool calls failing, and every run killed mid-way resumed to the same report. |
 | [slotfill](https://github.com/umer-78/slotfill) · [demo](https://umer-78.github.io/slotfill/) | Strict-schema extraction from scanned receipts. A small trained extractor validates 98.5% of the time against 83.5% for rules, gets totals right 94% of the time and runs in under 4 ms on a CPU. |
 | [fieldnote](https://github.com/umer-78/fieldnote) · [demo](https://umer-78.github.io/fieldnote/) | Answers read off page images and cited with a crop of where they came from. The right receipt comes first for 87.5% of questions whose answer exists only in the image. |
+| [ai-automation-demos](https://github.com/umer-78/ai-automation-demos) | Two working builds for client work: an agency automation hub (client onboarding, ad reporting with alerts, AI website drafts) and a B2B sales agent that researches real companies, scores them, reads a CRM and drafts emails that wait for a person to approve them. 165 tests, with 3D front ends in React Three Fiber. |
 
 ## Data & analytics
 
