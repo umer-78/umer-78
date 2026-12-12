@@ -59,7 +59,7 @@ interactive 3D scene about its own project, drawn with three.js.
 | [research-agents](https://github.com/umer-78/research-agents) · [demo](https://umer-78.github.io/research-agents/) | Multi-agent research with durable state, budgets and cited findings. It answered 94% of sub-questions with 15% of tool calls failing, and every run killed mid-way resumed to the same report. |
 | [slotfill](https://github.com/umer-78/slotfill) · [demo](https://umer-78.github.io/slotfill/) | Strict-schema extraction from scanned receipts. A small trained extractor validates 98.5% of the time against 83.5% for rules, gets totals right 94% of the time and runs in under 4 ms on a CPU. |
 | [fieldnote](https://github.com/umer-78/fieldnote) · [demo](https://umer-78.github.io/fieldnote/) | Answers read off page images and cited with a crop of where they came from. The right receipt comes first for 87.5% of questions whose answer exists only in the image. |
-| [ai-automation-demos](https://github.com/umer-78/ai-automation-demos) | Two working builds for client work: an agency automation hub (client onboarding, ad reporting with alerts, AI website drafts) and a B2B sales agent that researches real companies, scores them, reads a CRM and drafts emails that wait for a person to approve them. 165 tests, with 3D front ends in React Three Fiber. |
+| [ai-automation-demos](https://github.com/umer-78/ai-automation-demos) · [demo](https://automation-hub-3d.onrender.com) | Two working builds for client work: an agency automation hub (client onboarding, ad reporting with alerts, AI website drafts) and a B2B sales agent that researches real companies, scores them, reads a CRM and drafts emails that wait for a person to approve them. 165 tests, with 3D front ends in React Three Fiber. |
 
 ## Data & analytics
 
@@ -71,7 +71,7 @@ interactive 3D scene about its own project, drawn with three.js.
 | [timeseries-forecasting](https://github.com/umer-78/timeseries-forecasting) · [demo](https://umer-78.github.io/timeseries-forecasting/) | Baselines, exponential smoothing and rolling-origin backtesting with no dependencies. MASE is scaled by the training window, and a test proves no fold ever sees data past its own origin. |
 | [sales-insights](https://github.com/umer-78/sales-insights) · [demo](https://umer-78.github.io/sales-insights/) | pandas analysis with an audit trail: every row dropped in cleaning is counted and explained. Cohort retention, RFM segmentation, seasonality. |
 | [ta-indicators](https://github.com/umer-78/ta-indicators) · [demo](https://umer-78.github.io/ta-indicators/) | Dependency-free technical indicators in strict TypeScript, checked against published worked examples. |
-| [stocksense](https://github.com/umer-78/stocksense) · [site](https://umer-78.github.io/stocksense/) | Inventory forecasting for Shopify, a replacement for the retired Stocky: days-to-stockout and reorder quantities per variant, with the arithmetic shown behind every number. Remix + Shopify App Bridge, 90 tests over the forecasting, billing and import logic. |
+| [stocksense](https://github.com/umer-78/stocksense) · [site](https://umer-78.github.io/stocksense/) | Forelark: inventory forecasting for Shopify, a replacement for the retired Stocky: days-to-stockout and reorder quantities per variant, with the arithmetic shown behind every number. Remix + Shopify App Bridge, 90 tests over the forecasting, billing and import logic. |
 
 ## Applications & services
 
@@ -101,7 +101,6 @@ interactive 3D scene about its own project, drawn with three.js.
 | [GD_PROJECT](https://github.com/umer-78/GD_PROJECT) · [play](https://umer-78.github.io/GD_PROJECT/play/) | Treasure Hunt, a 3D maze game: five temple levels, sentries whose line of sight is drawn on the floor, telegraphed traps, and a camera that never ends up inside a wall. Built in Unity with C#, and ported to three.js so it plays in the browser. |
 | [snake-game](https://github.com/umer-78/snake-game) · [demo](https://umer-78.github.io/snake-game/) | Snake on a canvas with the rules separated from the rendering and unit tested: queued turns mean two fast key presses can't fold the snake into itself. |
 | arcanum-of-warrior · private | A fantasy action game in Unity: a menu and level select lead into five levels of melee and gunfire combat, with a flying companion that spots enemies and fights at your side. |
-| treasure-hunt · private | The first Unity prototype of Treasure Hunt: a third-person explorer that moves relative to the camera, built on Unity's Input System. The finished game is GD_PROJECT above. |
 
 ---
 
